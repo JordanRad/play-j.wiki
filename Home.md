@@ -4,7 +4,7 @@ I am Jordan Radushev, ICT & Software Engineering student in Semester 6. In the f
 My experience with developing eneterprise software is based on the internship I completed in Semester 5. I was in a large international company which develops enterpise software, used by many customers around the world. 
 
 # Projects
-For the follwing semester I need to fulfil 8 Learning Outcomes by developing 2 projects. The objectives of the learning outcomes will be applied in either one of the projects or in both projects. Here is a brief description of the projects.
+For the follwing semester I need to fulfil 8 Learning Outcomes (LOs) by developing 2 projects. The objectives of the learning outcomes will be applied in either one of the projects or in both projects. Here is a brief description of the projects.
 
 ## Individual Project
 PlayJ is a web-based music player. I was inspired by Spotify, and PlayJ is in fact like a Spotify clone for the educational purposes of Semester 6 – Enterprise Software Development. 
