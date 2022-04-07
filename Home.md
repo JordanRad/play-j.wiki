@@ -9,8 +9,13 @@ For the follwing semester I need to fulfil 8 Learning Outcomes by developing 2 p
 ## Individual Project
 PlayJ is a web-based music player. I was inspired by Spotify, and PlayJ is in fact like a Spotify clone for the educational purposes of Semester 6 – Enterprise Software Development. 
 
+Code Repository URL - https://github.com/JordanRad/play-j
+
 ## Group Project
 DinnerInMotion is a restaurant that provides unique service and experience. However, they use a lot of systems that are not integrated well with each other and a lot of work is done manually. Our project is to provide a dashboard overview so that the client can measure whether changes have been successful by looking and comparing things such as revenue, customers, expenses and so on.
+
+
+Code Repository URL - https://git.fhict.nl/I435726/s6-rb05-group3
 
 
 
