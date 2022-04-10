@@ -9,7 +9,7 @@ For the follwing semester I need to fulfil 8 Learning Outcomes (LOs) by developi
 Also, here is a list of links with files, related to my documentation, regarding the LOs of Semester 6:
 - Emerging Trends Research - https://docs.google.com/document/d/1kqfDiksr9-_XRH8DJSueW2lSG-xzeaipAZBTkR53c6I/edit?usp=sharing
 - PlayJ Analysis Document - https://docs.google.com/document/d/1SvlQG8xyBjV4l1XvzuRqh91Mj4ofaAoMlVE0mwfXufc/edit?usp=sharing
-- Technical & Research Document - https://docs.google.com/document/d/1Q7jB4wpA74IfpzIRCBQ173akGKgoBYdZswmqCj4Q6WE/edit?usp=sharing
+- Technical Research Document - https://docs.google.com/document/d/1Q7jB4wpA74IfpzIRCBQ173akGKgoBYdZswmqCj4Q6WE/edit?usp=sharing
 
 ## Individual Project
 PlayJ is a web-based music player. I was inspired by Spotify, and PlayJ is in fact like a Spotify clone for the educational purposes of Semester 6 – Enterprise Software Development. 
