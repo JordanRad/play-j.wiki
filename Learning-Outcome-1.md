@@ -20,6 +20,6 @@ Also we participated in a game with other teams called *Taro Cards of Tech* when
 
 ## Self-refelction
 I think we are a very nice team. Each of us is collaborative and productive which is the reason why our project is developing so fast. We also value the quality of our work which contributes to the project even more. 
-I would assess my work on this outcome as *Proficient*, because there is still room for improvement when it comes to the development part of the project. We stil need some more research and practical knowledge about Enterprise Software 
+I would assess my work on this outcome as **Proficient**, because there is still room for improvement when it comes to the development part of the project. We stil need some more research and practical knowledge about Enterprise Software 
 
 
