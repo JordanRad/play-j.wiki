@@ -26,7 +26,7 @@ With messaging component:
 
 Each component can be replicated within the architecture which will introduce a load balancer to the system.
 
-## Self-refelction
+## Self-reflection
 #### Sprint 1&2
 I would assess my work on this learning outcome as **Beginning**. I have not reached the step when I can state that my application is highly scalable, however I continue my research on this topic.
 
