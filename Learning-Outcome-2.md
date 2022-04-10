@@ -11,6 +11,6 @@ I try to follow best practices in my code. Of course, I spend some time research
 #### Sprint 1&2
 Currently I am gathering as much information as possible. This information will be later syntesized in my documentation where my research, along with the research outcomes will be present. By now, most of the research is applied in my code which can be seen in the repositories of both projects. 
 
-## Self-refelction
+## Self-reflection
 #### Sprint 1&2
 I would assess my work on this learning outcome as **Beginning**, because I still need to document the most important part of my research, so I can justify what I apply in my code.
