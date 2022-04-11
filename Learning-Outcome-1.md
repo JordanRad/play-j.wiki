@@ -15,7 +15,7 @@ I always try to actively contribute to the project, by giving valid arguments (b
 Here is a list of documents which we wrote to fulfil our learning outcomes:
 - Design Oriented Research Document - https://docs.google.com/document/d/1NmMZu88x8fkv0wy26W7krSz9qljctW0r248F4kj4xwI/edit?usp=sharing
 - Ethical Design Document - https://docs.google.com/document/d/1dgzW0iISrTJTOKi_knqRTdYSJ4bIwKi1PpmravCLoeY/edit?usp=sharing
-- Organization Document - https://docs.google.com/document/d/1w5ljuydGbpKUwRBic7CdMog1PSkNchRA-ZweN8QDo-I/edit?usp=sharing
+- Organization Document - https://docs.google.com/document/d/1sl12ZgSAkY68zotGkINUgHFsniZ-5kRDTVRaqLNB290/edit?usp=sharing
 
 Also we participated in a game with other teams called *Taro Cards of Tech* when we presented our ideas and tried to find some ethical issues in our system design.
 
