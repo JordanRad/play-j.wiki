@@ -6,6 +6,7 @@ To achieve this outcome I need to have some thoughts about my future career and 
 
 ## Contribution
 For both projects I work mainly with technologies I have never or barely used before which is basically what this learning outcome is all about. I assume that being able to adapt to any technology quickly is crucial for every developer, because the technology is constantly changing and we have to be more "flexible" as professionals.
+
 I also joined the career day at Fontys which gave me new oportunities to think about. I also had a talk with 6-7 companies which was really valuable for me when it comes not only to my graduation assignment, but also for my future career as a software engineer in general.
 
 ## Self-reflection
