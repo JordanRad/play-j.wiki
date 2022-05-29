@@ -9,6 +9,18 @@ For both projects I work mainly with technologies I have never or barely used be
 
 I also joined the career day at Fontys which gave me new oportunities to think about. I also had a talk with 6-7 companies which was really valuable for me when it comes not only to my graduation assignment, but also for my future career as a software engineer in general.
 
+Currently I am very interested in backend development. Recently I changed to Go, as main programming language. It is gaining popularity, and I belive it will become the next "superpower" in software development. Joining the Go communitiy at this stage can reveal many advatages in future.
+Besides that, I want to become a better full-stack developer which means I should put more effort in my frontend development. I see myself as a progressing Junior developer after the semester.
+
+Link to my LinkedIn account - [LinkedIn profile](https://www.linkedin.com/in/jordan-radushev-76665b1a4/)
+
+Here is my CV: 
+
+<img src="https://github.com/JordanRad/play-j/blob/main/resources/Jordan%20Radushev.png" alt="CV" width=750/>
+
+
 ## Self-reflection
-#### Sprint 0,1&2
+#### Sprint 0&1
 I would give myself **Proficient** here. I work with totally different technologies on both projects and most of them are new to me which is a nice challenge to handle with for the semester.
+#### Sprint 2&3
+I would give myself **Proficient** here. I gained a lot of practical knowledge, in terms of career progress.
