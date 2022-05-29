@@ -20,7 +20,7 @@ Reference links:
 - [Sprint delivery documents - Individual Project](https://github.com/JordanRad/play-j/tree/main/resources/documents)
 
 ## Evidence 
-#### Sprint 0&1
+#### Sprint 1&2
 Here is a list of documents which we wrote to fulfil our learning outcomes:
 - Design Oriented Research Document - https://docs.google.com/document/d/1NmMZu88x8fkv0wy26W7krSz9qljctW0r248F4kj4xwI/edit?usp=sharing
 - Ethical Design Document - https://docs.google.com/document/d/1dgzW0iISrTJTOKi_knqRTdYSJ4bIwKi1PpmravCLoeY/edit?usp=sharing
@@ -28,17 +28,17 @@ Here is a list of documents which we wrote to fulfil our learning outcomes:
 
 Also we participated in a game with other teams called *Taro Cards of Tech* when we presented our ideas and tried to find some ethical issues in our system design.
 
-#### Sprint 2&3
+#### Sprint 3&4
 These 2 sprints were very intensive in terms of effort we put to fulfill our goals. We received a lot of feedback by the end of sprint 3, because we lacked adding much business value for the sprint and it appeared that we had slightly chnaged our direction according to the Scrum principles. We imediately started processing the feedback and separated the work so, that everyone takes advantage of his/her own better skills which eventually resulted in a better workflow which respectively came with better sprint results.
 
 By the end of sprint 4 we corrected our mistakes and managed to add more business value to the project, for which we recived quite a positive feedback on the sprint delivery presentation. We already know where our weaknesses are and we strive to get better for the last 2 sprints. Our Jira board is almost empty by the end of the sprint which means we managed to meet our own expectations for the sprint.
 
 ## Self-reflection
-#### Sprint 0&1
+#### Sprint 1&2
 I think we are a very nice team. Each of us is collaborative and productive which is the reason why our project is developing so fast. We also value the quality of our work which contributes to the project even more. 
 I would assess my work on this outcome as **Proficient**, because there is still room for improvement when it comes to the development part of the project. We stil need some more research and practical knowledge about Enterprise Software.
 
-#### Sprint 2&3
+#### Sprint 3&4
 Recently, we have changed a lot in terms of our software development lifecycle. Our final goal is clear and we got better not only by gaining more theoretical and practical programming knowledge, but also we improved working in a agile scrum iterative workflow which can be clearly distinguished by seeing our performance at the presenations in the end of sprint 3 compared to the previous presentartions. I think we managed to improve enough, so we can get **Proficient** on this learning outcome.
 
 
