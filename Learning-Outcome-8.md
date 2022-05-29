@@ -15,6 +15,7 @@ All sensitive data is encrypted before being inserted in the datasbase. Therefor
 
 
 ## Self-reflection
+#### Sprint 1&2
 For this learning outcome I would give myself **Beginning** and I need to research even more about the stored data within microservices and apply best practices
 
 
