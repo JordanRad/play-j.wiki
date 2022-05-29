@@ -20,7 +20,7 @@ Here is my CV:
 
 
 ## Self-reflection
-#### Sprint 0&1
+#### Sprint 1&2
 I would give myself **Proficient** here. I work with totally different technologies on both projects and most of them are new to me which is a nice challenge to handle with for the semester.
-#### Sprint 2&3
+#### Sprint 3&4
 I would give myself **Proficient** here. I gained a lot of practical knowledge, in terms of career progress.
