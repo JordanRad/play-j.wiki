@@ -14,15 +14,15 @@ I extensively make use of the DOT framework when I learn new concepts for both p
 Please, refer to the above linked document for any technical and research questions, regarding my individual project.
 
 ## Evidence 
-#### Sprint 0&1
+#### Sprint 1&2
 I was gathering as much information as possible. This information was later syntesized in my documentation where my research, along with the research outcomes is present. Most of the research outcomes are applied in my code which can be seen in the repositories of both projects.
 
-#### Sprint 2&3
+#### Sprint 3&4
 During these 2 sprints I was researching furthermore about enterprise software. After many trials and errors, I can conclude that powerful enterprise software can be built efficiently by making usage of cloud providers and their features such as Google Cloud Platform and picking the right tools to build the business logic within a well strucutred microservice architecture. More information can be found in the [technical document](https://docs.google.com/document/d/1Q7jB4wpA74IfpzIRCBQ173akGKgoBYdZswmqCj4Q6WE)
 
 ## Self-reflection
-#### Sprint 0&1
+#### Sprint 1&2
 I would assess my work on this learning outcome as **Beginning**, because I still need to document the most important part of my research, so I can justify what I apply in my code.
 
-#### Sprint 2&3
+#### Sprint 3&4
 I would assess my work on this learning outcome as **Proficient**. I managed to strcuture my research correctly and gain a lot of theoretical knowledge out of it, so I fulill the learning outcomes.
