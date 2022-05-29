@@ -12,6 +12,13 @@ I always try to actively contribute to the project, by giving valid arguments (b
 
 Currently I have implemented half of our Restaurant Service (Product and Receipt domain), also I managed to create a Docker compose for development environment for me and my teammates (backend services + databases +nginx reverse proxy). This compose strucuture contains the same configuration as our production kubernete environment. I am also responsible for creating and further developing our Authentication service. Moreover, I am in the process of researching how our CSV file processing feature should be built.
 
+Reference links:
+- [Jira - Individual Project](https://mobieye.atlassian.net/jira/software/projects/PLAYJ/boards/10)
+- [Jira - Group Project](https://mobieye.atlassian.net/jira/software/projects/GROUP3/boards/9)
+- [Analysis document - Individual Project](https://docs.google.com/document/d/1SvlQG8xyBjV4l1XvzuRqh91Mj4ofaAoMlVE0mwfXufc/edit?usp=sharing)
+- [Technical document - Individual Project](https://docs.google.com/document/d/1Q7jB4wpA74IfpzIRCBQ173akGKgoBYdZswmqCj4Q6WE/edit)
+- [Sprint delivery documents - Individual Project](https://github.com/JordanRad/play-j/tree/main/resources/documents)
+
 ## Evidence 
 #### Sprint 0&1
 Here is a list of documents which we wrote to fulfil our learning outcomes:
