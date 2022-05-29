@@ -12,7 +12,7 @@ DevOps includes many tools the developers can use to make the development proces
 Currently I have setup CI for my monorepo of this project and my CI pipelines include only building step by now. Also, I have a Dockerfile to generate an image for my existing backend service and Docker compose for the database.
 
 ## Self-reflection
-#### Sprint 3&4
+#### Sprint 1&2
 I would assess my current progress on this learning outcome as **Beginning**. I have initial idea of how to use DevOps tools and concepts, although there is a lot more to be added.
 
 
