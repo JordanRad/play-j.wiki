@@ -8,27 +8,25 @@ First and foremost I need to define the units of my system. Once I know all syst
 Here is the initial architecture of my application:
 
 ***
-
-![](https://github.com/JordanRad/play-j/blob/main/resources/ArchitectureDiagramV1.png)
-
-In terms of scalability this is the evolution of my system:
-Without messaging component:
+<img src="https://github.com/JordanRad/play-j/blob/main/resources/ArchitectureDiagramV1.png" alt="V1" width=800/>
 
 ***
+Here is a diagram without a messaging component:
 
-![](https://github.com/JordanRad/play-j/blob/main/resources/ArchitectureDiagramV2.png)
-
-With messaging component:
+<img src="https://github.com/JordanRad/play-j/blob/main/resources/ArchitectureDiagramV2.png" alt="V1" width=800/>
 
 ***
+Here is a diagram of the Kubernetes deployment schema, including a messaging component, using gRPC:
 
-![](https://github.com/JordanRad/play-j/blob/main/resources/ArchitectureDiagramV3.png)
+<img src="https://github.com/JordanRad/play-j/blob/main/resources/ArchitectureDiagramV3.png" alt="V1" width=800/>
 
 Each component can be replicated within the architecture which will introduce a load balancer to the system.
 
 ## Self-reflection
-#### Sprint 1&2
+#### Sprint 0&1
 I would assess my work on this learning outcome as **Beginning**. I have not reached the step when I can state that my application is highly scalable, however I continue my research on this topic.
+#### Sprint 2&3
+I would assess my work on this learning outcome as **Proficient**. I managed to create a suitable schema of how to build a scalable distributed system.
 
 
 
