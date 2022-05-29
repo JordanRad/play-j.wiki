@@ -10,5 +10,5 @@ Currently I have only started my free trial with GCP and I researched how I can 
 ## Evidence 
 
 ## Self-refelction
-#### Sprint 1&2
+#### Sprint 0&1
 I would assess my contribution to this learning outcome as **Orienting**/**Beginning**.
