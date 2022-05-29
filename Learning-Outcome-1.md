@@ -10,7 +10,7 @@ This learning outcome can be achieved mainly by setting up a good team environme
 ## Contribution
 I always try to actively contribute to the project, by giving valid arguments (based on thorough research) when it comes to solving problems regarding the project. I also make my contributions in any aspect of the project including documentation, research, communication and last, but not least - the programming part.
 
-Currently I have implemented half of our Restaurant Service (Product and Receipt domain), also I managed to create a Docker compose for development environment for me and my teammates (backend services + databases +nginx reverse proxy). This compose strucuture contains the same configuration as our production kubernete environment. I am also responsible for creating and further developing our Authentication service. Moreover, I am in the process of researching how our CSV file processing feature should be built.
+Currently I have implemented half of our Restaurant Service (Product and Receipt domain), also I managed to create a Docker compose for development environment for me and my teammates (backend services + databases +nginx reverse proxy). This compose strucuture contains the same configuration as our production kubernete environment. I am also responsible for creating and further developing our Authentication service. Moreover, I am in the process of developing CSV file processing feature for our client.
 
 Reference links:
 - [Jira - Individual Project](https://mobieye.atlassian.net/jira/software/projects/PLAYJ/boards/10)
