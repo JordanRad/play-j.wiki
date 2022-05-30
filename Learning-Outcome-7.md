@@ -10,6 +10,8 @@ This learning outcome can be achieved by getting familiar with the security risk
 - Sensitive data such as passwords and payment details are encrypted before being stored in the database.
 - JWT token-based API security which generates a JWT for each user with lifespan of 12 hours. Once they are over the token is invalid and the user need to refresh it.
 
+
+
 ## Evidence 
 Please, refer to the code in the repository
 
