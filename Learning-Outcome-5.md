@@ -24,6 +24,10 @@ I have setup CI for my monorepo of this project and my CI pipelines include only
 #### Sprint 3&4
 I have significantly imrpoved my development lifecycle using the above mentioned techniques. Moreover I managed to deliver more functionalities and stay relavtively "bug-free" throughout the sprints.
 
+<img src="https://github.com/JordanRad/play-j/blob/main/resources/SonarCloud.png" alt="sonar" width=800/>
+
+*most of the code smells alrams came from the auto-generated code!
+
 ## Self-reflection
 #### Sprint 1&2
 I would assess my current progress on this learning outcome as **Beginning**. I have initial idea of how to use DevOps tools and concepts, although there is a lot more to be added.
