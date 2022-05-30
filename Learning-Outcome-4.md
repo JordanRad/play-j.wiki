@@ -20,7 +20,9 @@ Here is a diagram of the Kubernetes deployment schema, including a messaging com
 
 <img src="https://github.com/JordanRad/play-j/blob/main/resources/ArchitectureDiagramV3.png" alt="V1" width=800/>
 
-Each component can be replicated within the architecture which will introduce a load balancer to the system.
+Explanation:
+
+Kuberntetes provides sevral ingress controller opportunities. Kong seemed to be suitable, this is why I placed a Kong Ingress Controller as a proxy in my K8 cluster. Within the cluster can live N-replicas of each microservice. All of them are http-based services. A communication element has been added, using gRPC where Payment Service acts as a gRPC server and the Account Service acts as a gRPC client. Kubernetes, if used properly, can be more than enough to up/down scale the application, depending on the traffic. 
 
 ## Self-reflection
 #### Sprint 1&2
