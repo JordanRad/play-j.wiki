@@ -13,7 +13,40 @@ This learning outcome can be achieved by getting familiar with the security risk
 
 
 ## Evidence 
-Please, refer to the code in the repository
+#### Broken Access Control - prevention:
+
+<img src="https://github.com/JordanRad/play-j/blob/main/resources/BrokenAccessControl.png" alt="bac" width=1200/>
+
+*Each user can access only his/hers resources, based on the account_id which is part of the security token
+
+***
+
+#### SQL Injection - prevention:
+
+<img src="https://github.com/JordanRad/play-j/blob/main/resources/SQL-Injection.png" alt="sql-i" width=1200/>
+
+*Paramterezied SQL queries are injection-safe in Golang, written this way
+
+***
+
+#### OWASP Top 10 
+<img src="https://github.com/JordanRad/play-j/blob/main/resources/owasp.png" alt="sql-i" width=1200/>
+
+| Security Issue |  Prevention |
+|---|---|
+| Broken Access Control  | Each user has access only to his/hers own resoruces which prevents each user to modify other users' resources.  |
+| Cryptographic failiures | I have used a very well-known algorithm for encryption of sensitive data, called bcrypt|
+| Injection  |  Parmaterized SQL queries |
+| Insecure Design  |  I try not to expose any sensitive or security-related data. If I spot that I leaked a secret, I change this secret with a different one |
+| Security Misconfguration  |  I do not send any security-related data except for the jwt which has a lifespan of 12 and then becomes invalid |
+| Vulnerable and outdated components  |   |
+| Identification and Auth failiures |   |
+| Software and Data Integrity  failiures  |   |
+| Security Logging and Monitoring  | I log only the type of the operation and its starting and ending time. Any sensitive data is not displayed in the log  |
+| Server-side Request Forgery  |   |
+
+
+For more details, please refer to the code in the repository
 
 ## Self-refelction
 #### Sprint 1&2
