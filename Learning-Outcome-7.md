@@ -39,11 +39,11 @@ This learning outcome can be achieved by getting familiar with the security risk
 | Injection  |  Parmaterized SQL queries |
 | Insecure Design  |  I try not to expose any sensitive or security-related data. If I spot that I leaked a secret, I change this secret with a different one |
 | Security Misconfguration  |  I do not send any security-related data except for the jwt which has a lifespan of 12 and then becomes invalid |
-| Vulnerable and outdated components  |   |
+| Vulnerable and outdated components  | Dependatbot from GitHub notifies me, if a given depedency is insecure or deprecated  |
 | Identification and Auth failiures |   |
 | Software and Data Integrity  failiures  |   |
 | Security Logging and Monitoring  | I log only the type of the operation and its starting and ending time. Any sensitive data is not displayed in the log  |
-| Server-side Request Forgery  |   |
+| Server-side Request Forgery  |  Kong Ingress acts a reverse-proxy and the URLs of the microservices are hidden for the hackers |
 
 
 For more details, please refer to the code in the repository
