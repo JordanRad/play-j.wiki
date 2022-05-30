@@ -7,8 +7,7 @@ I am planning to fulfill this learning outcome by applying the microservices the
 ## Contribution & Evidence
 Applying microservices requires data distribution between the APIs. Here is my diagram of my data distribution between the PlayJ services:
 
-
-
+<img src="https://github.com/JordanRad/play-j/blob/main/resources/PlayJDBDiagram.png" alt="db" width=1200/>
 
 All sensitive data is encrypted before being inserted in the datasbase. Therefore a possible malicious attack can lead only to the exposure of encrypted sensitive data which reduces the risk of misusing the information by the potential attackers.
 
