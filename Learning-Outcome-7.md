@@ -52,6 +52,9 @@ For more details, please refer to the code in the repository
 #### Sprint 1&2
 I would say I deserve **Orienting**/**Beginning** for this learning outcome, because I still miss a lot of security in my system, however I am familiar with many security risks and I will add more security logic to the code in next sprints.
 
+#### Sprint 3&4
+I would say I am approaching **Proficient** for this learning outcome.
+
 
 
 
