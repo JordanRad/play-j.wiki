@@ -36,6 +36,10 @@ Both Individual project and Group project's applications seem to be GDPR complia
 
 All sensitive data is encrypted before being inserted in the datasbase. Therefore a possible malicious attack can lead only to the exposure of encrypted sensitive data which reduces the risk of misusing the information by the potential attackers.
 
+#### TICT reports
+- [TICT Report - Individual project](https://github.com/JordanRad/play-j/blob/main/resources/TICT%20PlayJ.pdf)
+- [TICT Report - Group project](https://github.com/JordanRad/play-j/blob/main/resources/TICT%20DynamicDash.pdf)
+
 ## Self-reflection
 
 #### Sprint 1&2
