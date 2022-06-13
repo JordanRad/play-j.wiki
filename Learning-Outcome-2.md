@@ -10,6 +10,8 @@ I try to follow best practices in my code. Of course, I spend some time research
 I extensively make use of the DOT framework when I learn new concepts for both projects and emerging trends research. Here are some links relevant to this learning outcome:
 - [Research Introduction](https://docs.google.com/document/d/1Q7jB4wpA74IfpzIRCBQ173akGKgoBYdZswmqCj4Q6WE#heading=h.fv2qudoopidp)
 - [Research Questions and Outcomes](https://docs.google.com/document/d/1Q7jB4wpA74IfpzIRCBQ173akGKgoBYdZswmqCj4Q6WE#heading=h.vnffwmmnx01e)
+- [Design Oriented Research - Group project](https://docs.google.com/document/d/1ykJ-CLaV9JCwIYZfptfeAf2DqyDZJvIKTOwTTqCrrjU/edit?usp=sharing)
+- [Emerging trends report](https://docs.google.com/document/d/1kqfDiksr9-_XRH8DJSueW2lSG-xzeaipAZBTkR53c6I/edit?usp=sharing)
 
 Please, refer to the above linked document for any technical and research questions, regarding my individual project.
 
