@@ -27,6 +27,9 @@ Kuberntetes provides sevral ingress controller opportunities. Kong seemed to be 
 ### Architecture remarks
 For both Individual and Group projects, I aimed to make extensive usage of cloud service, mainly because the automated scaling is already provided by the given platform (In both cases that was Google Cloud Platform). Kubernetes is a modern tool for scalable architectures and if configured properly, it could self-manage which saves a lot of time, effort from developer's side and respectivley a lot of money. All these factors are vitally important for any Enterprise Architecture where the smallest mistake can cost a lot of money.
 
+Also a nice tool to verify a scalable architecture is K6. Here is an example of testing a whole microservice with 10K user connections:
+<img src="https://github.com/JordanRad/play-j/blob/main/resources/FinanceServicePerformanceTest.PNG" alt="V1" width=800/>
+
 ## Self-reflection
 #### Sprint 1&2
 I would assess my work on this learning outcome as **Beginning**. I have not reached the step when I can state that my application is highly scalable, however I continue my research on this topic.
@@ -34,6 +37,6 @@ I would assess my work on this learning outcome as **Beginning**. I have not rea
 I would assess my work on this learning outcome as **Proficient**. I managed to create a suitable schema of how to build a scalable distributed system.
 
 #### Final Sprint 
-I would assess my work on this learning outcome as **Proficient/Advanced**, since I managed to explain how scalable my architecture is with all the tooling I used during the semster.
+I would assess my work on this learning outcome as **Advanced**, since I managed to explain how scalable my architecture is with all the tooling I used during the semster.
 
 
