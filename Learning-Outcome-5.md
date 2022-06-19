@@ -29,6 +29,11 @@ I have significantly imrpoved my development lifecycle using the above mentioned
 
 *most of the code smells alrams came from the auto-generated code!
 
+#### Final Sprint 
+I have added the most powerful tool to my development process, namely Kubernetes:
+
+<img src="https://github.com/JordanRad/play-j/blob/main/resources/Kubernetes.png" alt="k8" width=800/>
+
 ## Self-reflection
 #### Sprint 1&2
 I would assess my current progress on this learning outcome as **Beginning**. I have initial idea of how to use DevOps tools and concepts, although there is a lot more to be added.
