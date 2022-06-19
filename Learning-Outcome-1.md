@@ -15,7 +15,7 @@ Currently I have implemented half of our Restaurant Service (Product and Receipt
 Reference links:
 - [Jira - Individual Project](https://mobieye.atlassian.net/jira/software/projects/PLAYJ/boards/10)
 - [Jira - Group Project](https://mobieye.atlassian.net/jira/software/projects/GROUP3/boards/9)
-- [Analysis document - Individual Project](https://docs.google.com/document/d/1SvlQG8xyBjV4l1XvzuRqh91Mj4ofaAoMlVE0mwfXufc/edit?usp=sharing)
+- User stories [Analysis document - Individual Project](https://docs.google.com/document/d/1SvlQG8xyBjV4l1XvzuRqh91Mj4ofaAoMlVE0mwfXufc/edit?usp=sharing)
 - [Technical document - Individual Project](https://docs.google.com/document/d/1Q7jB4wpA74IfpzIRCBQ173akGKgoBYdZswmqCj4Q6WE/edit)
 - [Sprint delivery documents - Individual Project](https://github.com/JordanRad/play-j/tree/main/resources/documents)
 
