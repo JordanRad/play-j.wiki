@@ -21,7 +21,7 @@ I was gathering as much information as possible. This information was later synt
 #### Sprint 3&4
 During these 2 sprints I was researching furthermore about enterprise software. After many trials and errors, I can conclude that powerful enterprise software can be built efficiently by making usage of cloud providers and their features such as Google Cloud Platform and picking the right tools to build the business logic within a well strucutred microservice architecture. More information can be found in the [technical document](https://docs.google.com/document/d/1Q7jB4wpA74IfpzIRCBQ173akGKgoBYdZswmqCj4Q6WE)
 
-#### Last Sprint
+#### Final Sprint
 For the last sprint I managed to finish my emerging trends report, also I finalised my research documentation which was a very important part of both projects.
 
 ## Self-reflection
@@ -31,5 +31,5 @@ I would assess my work on this learning outcome as **Beginning**, because I stil
 #### Sprint 3&4
 I would assess my work on this learning outcome as **Proficient**. I managed to strcuture my research correctly and gain a lot of theoretical knowledge out of it, so I fulill the learning outcomes.
 
-#### Last Sprint
+#### Final Sprint
 I would assess my work as **Advanced** here, because I delivered all I was exected to submit and my documentation is very detailed and relevant to the research and projects I did.
