@@ -28,6 +28,7 @@ Kuberntetes provides sevral ingress controller opportunities. Kong seemed to be 
 For both Individual and Group projects, I aimed to make extensive usage of cloud service, mainly because the automated scaling is already provided by the given platform (In both cases that was Google Cloud Platform). Kubernetes is a modern tool for scalable architectures and if configured properly, it could self-manage which saves a lot of time, effort from developer's side and respectivley a lot of money. All these factors are vitally important for any Enterprise Architecture where the smallest mistake can cost a lot of money.
 
 Also a nice tool to verify a scalable architecture is K6. Here is an example of testing a whole microservice with 10K user connections:
+
 <img src="https://github.com/JordanRad/play-j/blob/main/resources/FinanceServicePerformanceTest.PNG" alt="V1" width=800/>
 
 ## Self-reflection
