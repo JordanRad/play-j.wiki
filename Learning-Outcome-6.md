@@ -45,6 +45,11 @@ Justification that the deployment works:
 
 <img src="https://github.com/JordanRad/play-j/blob/main/resources/Firebase.png" alt="firebase" width=1200/>
 
+***
+#### Sonar Cloud:
+
+<img src="https://github.com/JordanRad/play-j/blob/main/resources/SonarCloudProof.PNG" alt="sonar" width=1200/>
+
 
 
 ## Self-refelction
@@ -55,4 +60,4 @@ I would assess my contribution to this learning outcome as **Orienting**/**Begin
 I would assess my contribution to this learning outcome as **Proficient**.
 
 #### Final Sprint 
-I would assess my wokr here as Advanced, since I demonstrated that I have used a vast variety of Cloud Services during the semester, not only for deployment purposes.
+I would assess my wokr here as **Advanced**, since I demonstrated that I have used a vast variety of Cloud Services during the semester, not only for deployment purposes.
