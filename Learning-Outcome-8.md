@@ -48,5 +48,8 @@ For this learning outcome I would give myself **Beginning** and I need to resear
 #### Sprint 3&4
 For this learning outcome I would give myself **Proficient** as I managed to strucutre the data efficiently between the services on both projects.
 
+#### Final Sprint
+For this learning outcome I would give myself **Proficient/Advanced** as I managed to verify that my application is GDPR compliant and it is in compliance with any ethical cases.
+
 
 
