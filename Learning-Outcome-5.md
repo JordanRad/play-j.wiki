@@ -10,6 +10,7 @@ DevOps includes many tools the developers can use to make the development proces
 - CI pipelines which trigger common tests of the backend as well as the tests for a particular microservice. I set up a pipeline per service 
 - CD pipelines which build, tag and push Docker images to a registry (DockerHub in my case)
 - SonarCloud helps me carching bugs and errors at an early stage which is very beneficial for the project development.
+- Kubernetes was a nice deployment tooling. Relatively easy to use and very powerful, especially for highly scalable microservice architectures.
 
 Apart from the technical aspect of this topic, I managed to set up a suitable software development life cycle during the semester. At any point I knew what I did successfully and mostly covered it at least with some automated and manual tests to verify it and what I should do next. I separated the project into core features (epics in Jira) and tried to implement from the hardest features for me all the way to the easier ones.
 
@@ -34,6 +35,9 @@ I would assess my current progress on this learning outcome as **Beginning**. I 
 
 #### Sprint 3&4
 I would give myself here **Proficient**, mainly because I became better at writing quality software by taking advantage of some well-known DevSecOps practices.
+
+#### Final Sprint
+I would give myself an **Advanced**, since I demonstrated that I can utilize a lot of DevOps tools which contributed to a easier, more straightforward and secure development.
 
 
 
