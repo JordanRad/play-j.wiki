@@ -53,3 +53,6 @@ I would assess my contribution to this learning outcome as **Orienting**/**Begin
 
 #### Sprint 3&4
 I would assess my contribution to this learning outcome as **Proficient**.
+
+#### Final Sprint 
+I would assess my wokr here as Advanced, since I demonstrated that I have used a vast variety of Cloud Services during the semester, not only for deployment purposes.
