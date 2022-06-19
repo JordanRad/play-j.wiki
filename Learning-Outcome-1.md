@@ -10,7 +10,7 @@ This learning outcome can be achieved mainly by setting up a good team environme
 ## Contribution
 I always try to actively contribute to the project, by giving valid arguments (based on thorough research) when it comes to solving problems regarding the project. I also make my contributions in any aspect of the project including documentation, research, communication and last, but not least - the programming part.
 
-Currently I have implemented half of our Restaurant Service (Product and Receipt domain), also I managed to create a Docker compose for development environment for me and my teammates (backend services + databases +nginx reverse proxy). This compose strucuture contains the same configuration as our production kubernete environment. I am also responsible for creating and further developing our Authentication service. Moreover, I am in the process of developing CSV file processing feature for our client.
+Currently I have implemented half of our Restaurant Service (Product and Receipt domain), also I managed to create a Docker compose for development environment for me and my teammates (backend services + databases +nginx reverse proxy). This compose strucuture contains the same configuration as our production kubernete environment. I am also responsible for creating and further developing our Authentication service. Moreover, I managed to build the file mapper microservice and deploy it. It was a nice addition to our project.
 
 Reference links:
 - [Jira - Individual Project](https://mobieye.atlassian.net/jira/software/projects/PLAYJ/boards/10)
@@ -33,6 +33,9 @@ These 2 sprints were very intensive in terms of effort we put to fulfill our goa
 
 By the end of sprint 4 we corrected our mistakes and managed to add more business value to the project, for which we recived quite a positive feedback on the sprint delivery presentation. We already know where our weaknesses are and we strive to get better for the last 2 sprints. Our Jira board is almost empty by the end of the sprint which means we managed to meet our own expectations for the sprint.
 
+#### Final Sprint
+We managed to build a solid team which is visible in our work, especially the last 2-3 sprints. We got better not only as a team, but also as individual software engineers. We managed to finish more and more tasks with every next sprint. Last, but not least is the fact that we managed to build a whole product with a lot of different functionalities from the ground. We researched, strcutured and implemented the project ina nice way and this is why wa manged to finish the project on time.
+
 ## Self-reflection
 #### Sprint 1&2
 I think we are a very nice team. Each of us is collaborative and productive which is the reason why our project is developing so fast. We also value the quality of our work which contributes to the project even more. 
@@ -40,6 +43,9 @@ I would assess my work on this outcome as **Proficient**, because there is still
 
 #### Sprint 3&4
 Recently, we have changed a lot in terms of our software development lifecycle. Our final goal is clear and we got better not only by gaining more theoretical and practical programming knowledge, but also we improved working in a agile scrum iterative workflow which can be clearly distinguished by seeing our performance at the presenations in the end of sprint 3 compared to the previous presentartions. I think we managed to improve enough, so we can get **Proficient** on this learning outcome.
+
+#### Final Sprint 
+We succeeded in devivering the final product, along with all the required documentation and research, attached to it. We demonstrated that we are a good team, so is our project in the context of Enterprise Software. I would say we deserve an **Advanced** here as a final mark
 
 
 
