@@ -40,8 +40,8 @@ This learning outcome can be achieved by getting familiar with the security risk
 | Insecure Design  |  I try not to expose any sensitive or security-related data. If I spot that I leaked a secret, I change this secret with a different one |
 | Security Misconfguration  |  I do not send any security-related data except for the jwt which has a lifespan of 12 and then becomes invalid |
 | Vulnerable and outdated components  | Dependatbot from GitHub notifies me, if a given depedency is insecure or deprecated  |
-| Identification and Auth failiures |   |
-| Software and Data Integrity  failiures  |   |
+| Identification and Auth failiures | The client side application does not save any sensitive infromation, only a revokable JWT (which expires every 12 hours)  |
+| Software and Data Integrity failiures  | All sensitive data, regarding the application in terms of exposing data in the CI/CD pipeline is hidden behind GtiHub Secrets which automatically shows each secret as **** which is unreadble for potential attackers.  |
 | Security Logging and Monitoring  | I log only the type of the operation and its starting and ending time. Any sensitive data is not displayed in the log  |
 | Server-side Request Forgery  |  Kong Ingress acts a reverse-proxy and the URLs of the microservices are hidden for the hackers |
 
@@ -54,6 +54,9 @@ I would say I deserve **Orienting**/**Beginning** for this learning outcome, bec
 
 #### Sprint 3&4
 I would say I am approaching **Proficient** for this learning outcome.
+
+#### Final Sprint
+I would say I am approaching **Proficient/Advanced** for this learning outcome, since I have e security mechanism against the most common attacks on the Internet, however no application is 100% bulletproof.
 
 
 
