@@ -24,11 +24,16 @@ Explanation:
 
 Kuberntetes provides sevral ingress controller opportunities. Kong seemed to be suitable, this is why I placed a Kong Ingress Controller as a proxy in my K8 cluster. Within the cluster can live N-replicas of each microservice. All of them are http-based services. A communication element has been added, using gRPC where Payment Service acts as a gRPC server and the Account Service acts as a gRPC client. Kubernetes, if used properly, can be more than enough to up/down scale the application, depending on the traffic. 
 
+### Architecture remarks
+For both Individual and Group projects, I aimed to make extensive usage of cloud service, mainly because the automated scaling is already provided by the given platform (In both cases that was Google Cloud Platform). Kubernetes is a modern tool for scalable architectures and if configured properly, it could self-manage which saves a lot of time, effort from developer's side and respectivley a lot of money. All these factors are vitally important for any Enterprise Architecture where the smallest mistake can cost a lot of money.
+
 ## Self-reflection
 #### Sprint 1&2
 I would assess my work on this learning outcome as **Beginning**. I have not reached the step when I can state that my application is highly scalable, however I continue my research on this topic.
 #### Sprint 3&4
 I would assess my work on this learning outcome as **Proficient**. I managed to create a suitable schema of how to build a scalable distributed system.
 
+#### Final Sprint 
+I would assess my work on this learning outcome as **Proficient/Advanced**, since I managed to explain how scalable my architecture is with all the tooling I used during the semster.
 
 
