@@ -12,11 +12,18 @@ I also joined the career day at Fontys which gave me new oportunities to think a
 Currently I am very interested in backend development. Recently I changed to Go, as main programming language. It is gaining popularity, and I belive it will become the next "superpower" in software development. Joining the Go communitiy at this stage can reveal many advatages in future.
 Besides that, I want to become a better full-stack developer which means I should put more effort in my frontend development. I see myself as a progressing Junior developer after the semester.
 
+#### Go Applications
+During the semester I have been using Go mainly in my projects. The whole microservices architecture of my Individual project is based on Go. When it comes to the Group project, I created a seprate microservice, responsible for file processing and it is completely written in Go.
+
+#### Future career
+
 Link to my LinkedIn account - [LinkedIn profile](https://www.linkedin.com/in/jordan-radushev-76665b1a4/)
 
 Here is my CV: 
 
 <img src="https://github.com/JordanRad/play-j/blob/main/resources/Jordan%20Radushev.png" alt="CV" width=750/>
+
+
 
 
 ## Self-reflection
