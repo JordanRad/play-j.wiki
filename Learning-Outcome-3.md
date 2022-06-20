@@ -22,6 +22,18 @@ Here is an informative picture, showing the main stages of the technical role in
 #### Go Applications
 During the semester I have been using Go mainly in my projects. The whole microservices architecture of my Individual project is based on Go. When it comes to the Group project, I created a seprate microservice, responsible for file processing and it is completely written in Go.
 
+##### Individual Project 
+
+<img src="https://github.com/JordanRad/play-j/blob/main/resources/IPCode.PNG" alt="ip" width=800/>
+
+<img src="https://github.com/JordanRad/play-j/blob/main/resources/Kubernetes.png" alt="ip-deployment" width=800/>
+
+##### Group Project 
+
+<img src="https://github.com/JordanRad/play-j/blob/main/resources/FileService.png" alt="ip" width=800/>
+
+<img src="https://github.com/JordanRad/play-j/blob/main/resources/DeployementFileService.png" alt="ip-deployment" width=800/>
+
 
 Link to my LinkedIn account - [LinkedIn profile](https://www.linkedin.com/in/jordan-radushev-76665b1a4/)
 
