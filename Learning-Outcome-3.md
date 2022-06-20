@@ -29,7 +29,6 @@ Here is my CV:
 
 <img src="https://github.com/JordanRad/play-j/blob/main/resources/Jordan%20Radushev.png" alt="CV" width=750/>
 
-
 ## Self-reflection
 #### Sprint 1&2
 I would give myself **Proficient** here. I work with totally different technologies on both projects and most of them are new to me which is a nice challenge to handle with for the semester.
