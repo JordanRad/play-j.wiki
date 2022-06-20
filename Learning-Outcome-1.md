@@ -36,6 +36,10 @@ By the end of sprint 4 we corrected our mistakes and managed to add more busines
 #### Final Sprint
 We managed to build a solid team which is visible in our work, especially the last 2-3 sprints. We got better not only as a team, but also as individual software engineers. We managed to finish more and more tasks with every next sprint. Last, but not least is the fact that we managed to build a whole product with a lot of different functionalities from the ground. We researched, strcutured and implemented the project ina nice way and this is why wa manged to finish the project on time.
 
+#### Peer Review
+
+<img src="https://github.com/JordanRad/play-j/blob/main/resources/PeerReview.PNG" alt="Journey" width=600/>
+
 ## Self-reflection
 #### Sprint 1&2
 I think we are a very nice team. Each of us is collaborative and productive which is the reason why our project is developing so fast. We also value the quality of our work which contributes to the project even more. 
